@@ -1,5 +1,5 @@
 [phases.setup]
-nixPkgs = ["python310", "pip"]
+nixPkgs = ["python310"]
 
 [phases.install]
 cmds = ["cd backend && python3.10 -m pip install -r requirements.txt"]
