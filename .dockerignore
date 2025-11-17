@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Frontend (not needed in backend Docker image)
+frontend/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Env files
+.env
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Tests
+tests/
+*.pytest_cache/
+
+# Docs
+README.md
+DEPLOYMENT.md
+LICENSE
